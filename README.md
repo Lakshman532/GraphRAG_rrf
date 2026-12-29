@@ -2,6 +2,17 @@
 
 Ask questions about parallel and distributed computing in a single Chainlit chat. The assistant searches textbook passages with MiniLM and Neo4j, combines rankings by chunk ID, and sends selected evidence to a local Qwen model. Open **Response details** to inspect the excerpts that reached the model.
 
+## Engineering skills
+
+| Area | Implementation |
+| --- | --- |
+| Python backend | Session management, asynchronous UI calls and deterministic calculations |
+| Information retrieval | MiniLM embeddings, cosine similarity, query expansion and weighted reciprocal rank fusion |
+| Data modeling | Neo4j and Cypher for connected concepts, ChromaDB for passage embeddings |
+| Testing | Python unit tests, retrieval comparisons and source-label validation |
+
+[Retrieval code](src/retrievers.py) · [Answer pipeline](src/chatbot.py) · [Test suite](tests/) · [Evaluation script](evaluate.py)
+
 ## Run on Windows
 
 Use Python 3.11–3.13, Git, Ollama, and a dedicated Neo4j Aura database. Run commands from the repository root. The first run downloads MiniLM and a tokenizer vocabulary. Neo4j Aura requires internet access.
@@ -58,3 +69,8 @@ Unit tests use fixtures without external services. The last command runs five qu
 ## Project background
 
 Educational adaptation inspired by [Rithvik-d’s Graph RAG project for parallel and distributed computing](https://github.com/Rithvik-d/Enhanced-Parallel-and-Distributed-Computing-Learning-through-Graph-RAG). This edition uses the custom local extractor, query expansion, equation repairs and single-response frontend developed during the project, with a rewritten storage and retrieval pipeline. Course PDFs, original datasets, local credentials and upstream deployment scripts are excluded. This edition targets local Ollama and Aura. It does not include the upstream OpenAI provider or Docker setup.
+
+## More projects by Lakshman Chillapalli
+
+- [NetScope](https://github.com/Lakshman532/NetScope) · Windows network diagnostics
+- [Digital Dumpster](https://github.com/Lakshman532/Digital-Dumpster) · Web reporting prototype
