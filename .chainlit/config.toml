@@ -1,0 +1,19 @@
+[project]
+allow_origins = ["http://localhost:8000", "http://127.0.0.1:8000"]
+
+[features]
+unsafe_allow_html = false
+latex = true
+
+[features.spontaneous_file_upload]
+enabled = false
+
+[UI]
+name = "GraphRAG Assistant"
+default_theme = "dark"
+custom_css = "/public/style.css"
+logo_file_url = "/public/logo.svg"
+default_avatar_file_url = "/public/logo.svg"
+
+[meta]
+generated_by = "2.12.0"

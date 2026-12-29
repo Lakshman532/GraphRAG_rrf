@@ -1,0 +1,156 @@
+/* GraphRAG Assistant - Custom Theme */
+
+.dark {
+    --background: 222 47% 7%;
+    --foreground: 210 40% 96%;
+
+    --card: 222 40% 11%;
+    --card-foreground: 210 40% 96%;
+
+    --popover: 222 40% 11%;
+    --popover-foreground: 210 40% 96%;
+
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 221 36% 17%;
+    --secondary-foreground: 210 40% 96%;
+
+    --muted: 222 35% 15%;
+    --muted-foreground: 215 20% 72%;
+
+    --accent: 217 40% 20%;
+    --accent-foreground: 199 95% 80%;
+
+    --border: 217 32% 22%;
+    --input: 217 32% 22%;
+    --ring: 217 91% 60%;
+
+    --sidebar-background: 222 47% 9%;
+    --sidebar-foreground: 210 40% 96%;
+    --sidebar-border: 217 32% 20%;
+    --sidebar-accent: 217 40% 18%;
+    --sidebar-primary: 217 91% 60%;
+}
+
+/* Typography */
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.dark body {
+    background-color: #090f1d;
+    color: #e2e8f0;
+}
+
+/* Headings */
+
+.dark h1,
+.dark h2 {
+    color: #93c5fd;
+    font-weight: 650;
+    letter-spacing: -0.5px;
+}
+
+.dark h3 {
+    color: #67e8f9;
+}
+
+/* Message readability */
+
+.markdown-body p {
+    line-height: 1.8;
+}
+
+.markdown-body li {
+    line-height: 1.8;
+    margin-bottom: 5px;
+}
+
+.dark .markdown-body strong {
+    color: #bfdbfe;
+}
+
+/* Chat input */
+
+.dark #chat-input {
+    color: #f1f5f9;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.dark #chat-input::placeholder {
+    color: #94a3b8;
+}
+
+.dark #chat-input-container {
+    background: #111c30;
+    border: 1px solid #293b58;
+    border-radius: 22px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.22);
+}
+
+.dark #chat-input-container:focus-within {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 3px rgba(59,130,246,0.12);
+}
+
+/* Send button */
+
+.dark #chat-submit {
+    background: linear-gradient(135deg,#2563eb,#0891b2);
+    color: white;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+}
+
+.dark #chat-submit:hover:not(:disabled) {
+    transform: scale(1.06);
+}
+
+/* Links */
+
+.dark a {
+    color: #67e8f9;
+}
+
+.dark a:hover {
+    color: #93c5fd;
+}
+
+/* Code blocks */
+
+.dark pre {
+    background: #080e1a;
+    border: 1px solid #24334c;
+    border-radius: 12px;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
+
+/* Text selection */
+
+::selection {
+    background: #2563eb;
+    color: white;
+}
